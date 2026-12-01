@@ -113,6 +113,10 @@ h2 {
     color: #00d9ff;
 }
 
+h4 {
+    margin-top: 80px;
+}
+
 .o-hre-obsah {
     display: flex;
     gap: 30px;
