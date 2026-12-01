@@ -1,3 +1,3 @@
 # GTA6-Praxe
 
-Práce v předmětu Praxe
+https://thedav1.github.io/GTA6-Web-Praxe/
